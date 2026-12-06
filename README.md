@@ -132,3 +132,11 @@ python -m pytest -v
 
 詳細之 **WebUI 四大功能分頁操作**、**Neo4j 圖譜同步**、**同區域網路 (LAN) 分享**、**跨網路 Cloudflare Tunnel 免設定部署**，以及 **如何新增自訂台灣健保藥物**，請閱讀：
 👉 **[完整教學手冊 (docs/TUTORIAL.md)](docs/TUTORIAL.md)**
+
+## License & Commercial Partnership
+
+This project is **not open-source**. Copyright (c) 2026 Shang-Yu Wu. All Rights Reserved.
+
+* **Evaluation Use:** You are welcome to inspect and run this code internally for non-commercial testing and technical evaluation (see the `LICENSE` file for full terms).
+* **Commercial Use:** Any production deployment, commercial integration, or redistribution requires a prior written commercial license. If you are interested in commercial licensing, custom integration, or technical partnership, please reach out via GitHub Issues or the contact information on my GitHub profile.
+* **Contributions:** To keep intellectual property ownership clean during the early commercial partnership stage, this repository currently welcomes bug reports and suggestions via Issues, while external Pull Requests are closed.
